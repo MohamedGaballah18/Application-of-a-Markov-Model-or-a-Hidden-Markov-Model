@@ -242,9 +242,3 @@ pip install numpy pandas matplotlib networkx jupyter
 - Understanding Forward, Backward, Gamma, and Xi calculations.
 - Training HMM parameters with the Baum–Welch algorithm.
 - Evaluating unsupervised hidden-state discovery without using labels during training.
-
----
-
-## Author
-
-Add your name and contact information here.
